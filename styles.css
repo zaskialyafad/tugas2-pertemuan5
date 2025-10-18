@@ -1,0 +1,73 @@
+body {
+    background: linear-gradient(to right, #405cff, #dba9ff);
+}
+
+h1 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+form {
+    width: 500px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+input {
+    width: 100%;
+    border: 1px solid lightgray;
+    margin-bottom: 10px;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid blue;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+}
+
+button:hover {
+    background-color: lightblue;
+    color: #000;
+    cursor: pointer;
+}
+
+#errorMessage {
+    color: red;
+    font-size: small;
+}
+
+#daftar {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #ccc;
+    width: 500px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+}
+
+#daftar li {
+    padding: 10px;
+    border-bottom: 1px solid lightgray;
+}
+
+.invalid {
+    border: 2px solid red;
+}
+
+.valid {
+    border: 2px solid green;
+}
